@@ -1,0 +1,14 @@
+Categories:
+  - Education
+  - Office
+License: Proprietary
+WebSite: https://kurtchaco.pythonanywhere.com
+AutoName: Admin Instituto Inglés
+Summary: Panel Admin, Blog Interno y Chat Docente para Institutos de Inglés
+Description: |-
+  Aplicación oficial de gestión institucional para Directivos, Profesores y Personal Administrativo:
+  • Panel de Administración completo con control de permisos por rol.
+  • Gestión de alumnos, profesores, cursos, materias, asistencias, calificaciones y pagos.
+  • Blog Interno institucional y blogs por curso/profesor.
+  • Chat Docente tipo Telegram (Grupo General, salas por curso y mensajes 1 a 1).
+  • Seguridad de sesión sin guardado de contraseñas y tema Claro/Oscuro Verde Inglés.

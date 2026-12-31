@@ -1,0 +1,54 @@
+{
+  "METADATA_VERSION": 20002,
+  "allow_disabled_algorithms": false,
+  "com.englishacademy.admin_28.apk": {
+    "hash": "cd090479d8c0cfa0ad57dc04310f28ee6305900c7ab3b1585b7460e02a8b599a",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "com.englishacademy.admin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "com.englishacademy.admin",
+    "versionCode": 28,
+    "name": "Admin Instituto Ingl\u00e9s",
+    "versionName": "1.0.28",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 33,
+    "sig": "f0eda450186e0f31c092b807511886de",
+    "signer": "6d52c1b08e359eb4161c0edc33666bbf3bd7245640ee47ead201b552e3c3a949",
+    "size": 4858990,
+    "apkName": "com.englishacademy.admin_28.apk",
+    "added": 1798732394.730104
+  }
+}
